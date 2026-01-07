@@ -1,0 +1,14 @@
+/Users/Elaine/Desktop/BooleanComparisonApp/bin/Debug/net10.0/BooleanComparisonApp
+/Users/Elaine/Desktop/BooleanComparisonApp/bin/Debug/net10.0/BooleanComparisonApp.deps.json
+/Users/Elaine/Desktop/BooleanComparisonApp/bin/Debug/net10.0/BooleanComparisonApp.runtimeconfig.json
+/Users/Elaine/Desktop/BooleanComparisonApp/bin/Debug/net10.0/BooleanComparisonApp.dll
+/Users/Elaine/Desktop/BooleanComparisonApp/bin/Debug/net10.0/BooleanComparisonApp.pdb
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/BooleanComparisonApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/BooleanComparisonApp.AssemblyInfoInputs.cache
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/BooleanComparisonApp.AssemblyInfo.cs
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/BooleanComparisonApp.csproj.CoreCompileInputs.cache
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/BooleanComparisonApp.dll
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/refint/BooleanComparisonApp.dll
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/BooleanComparisonApp.pdb
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/BooleanComparisonApp.genruntimeconfig.cache
+/Users/Elaine/Desktop/BooleanComparisonApp/obj/Debug/net10.0/ref/BooleanComparisonApp.dll
